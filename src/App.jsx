@@ -226,7 +226,13 @@ function About({ aboutSchool, topics }) {
 function IITKGP({ aboutIITKGP, organizers }) {
   return (
     <Section id="iitkgp" eyebrow="The host" title="IIT Kharagpur" tone="tint">
-      <div className="two-col">
+      <div className="host-grid">
+        {aboutIITKGP.photo && (
+          <figure className="host-photo">
+            <img src={aboutIITKGP.photo} alt={aboutIITKGP.photoCaption || "IIT Kharagpur"} loading="lazy" />
+            {aboutIITKGP.photoCaption && <figcaption>{aboutIITKGP.photoCaption}</figcaption>}
+          </figure>
+        )}
         <div className="prose">
           {aboutIITKGP.paragraphs.map((p, i) => (
             <p key={i}>{p}</p>
@@ -240,27 +246,23 @@ function IITKGP({ aboutIITKGP, organizers }) {
             ))}
           </div>
         </div>
-        <div>
-          {organizers.map((o) => (
-            <div className="card organizer" key={o.name}>
-              <div className="organizer-head">
-                <Avatar photo={o.photo} name={o.name} size="lg" />
-                <div>
-                  <p className="role">{o.role}</p>
-                  <h3>{o.name}</h3>
-                  <p className="muted">{o.affiliation}</p>
-                </div>
-              </div>
-              <p>{o.bio}</p>
-              {o.email && (
-                <a className="text-link" href={`mailto:${o.email}`}>
-                  {o.email}
-                </a>
-              )}
-            </div>
-          ))}
-        </div>
       </div>
+      {organizers.map((o) => (
+        <div className="card organizer organizer-wide" key={o.name}>
+          <Avatar photo={o.photo} name={o.name} size="xl" />
+          <div>
+            <p className="role">{o.role}</p>
+            <h3>{o.name}</h3>
+            <p className="muted">{o.affiliation}</p>
+            <p className="organizer-bio">{o.bio}</p>
+            {o.email && (
+              <a className="text-link" href={`mailto:${o.email}`}>
+                {o.email}
+              </a>
+            )}
+          </div>
+        </div>
+      ))}
     </Section>
   );
 }
