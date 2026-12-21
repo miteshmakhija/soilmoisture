@@ -63,8 +63,8 @@ function Header({ event, application }) {
         <a href="#top" className="brand" onClick={() => setOpen(false)}>
           <img src="/favicon.svg" alt="" width="34" height="34" />
           <span>
-            <strong>{event.shortName}</strong>
-            <small>IIT Kharagpur</small>
+            <strong>{event.title}</strong>
+            <small>{event.year} · {event.edition}</small>
           </span>
         </a>
         <button
@@ -149,10 +149,10 @@ function Hero({ event, application }) {
         <path d="M60 40 L60 52" stroke="#e8eef7" strokeWidth="2" />
       </svg>
       <div className="container hero-inner">
-        <p className="hero-kicker">{event.sponsorLine}</p>
+        <p className="hero-kicker">{event.kicker}</p>
         <h1>
           {event.title}
-          <span>{event.shortName.replace(/^ISMS\s*/, "")} · {event.edition}</span>
+          <span>{event.year} · {event.edition}</span>
         </h1>
         <p className="hero-tagline">{event.tagline}</p>
         <div className="hero-meta">
@@ -192,21 +192,17 @@ function About({ aboutSchool, topics }) {
           {aboutSchool.paragraphs.map((p, i) => (
             <p key={i}>{p}</p>
           ))}
-          <a className="text-link" href={aboutSchool.parentSiteUrl} target="_blank" rel="noreferrer">
-            Visit the IEEE GRSS ISMS website →
-          </a>
         </div>
-        <div className="card editions">
-          <h3>Previous editions</h3>
-          <ol className="timeline">
-            {aboutSchool.pastEditions.map((e) => (
-              <li key={e.year} className={e.current ? "current" : ""}>
-                <span className="year">{e.year}</span>
-                <span>{e.place}</span>
-                {e.current && <em>This edition</em>}
-              </li>
+        <div className="card glance">
+          <h3>At a glance</h3>
+          <dl>
+            {aboutSchool.atAGlance.map((g) => (
+              <div key={g.label}>
+                <dt>{g.label}</dt>
+                <dd>{g.value}</dd>
+              </div>
             ))}
-          </ol>
+          </dl>
         </div>
       </div>
       <h3 className="sub-title">What you will learn</h3>
@@ -477,11 +473,11 @@ function Footer({ contact, event }) {
           <div className="brand brand-light">
             <img src="/favicon.svg" alt="" width="34" height="34" />
             <span>
-              <strong>{event.shortName}</strong>
-              <small>{event.title}</small>
+              <strong>{event.title}</strong>
+              <small>{event.year} · {event.edition}</small>
             </span>
           </div>
-          <p className="muted-light">{event.sponsorLine}. Hosted by IIT Kharagpur.</p>
+          <p className="muted-light">{event.sponsorLine}.</p>
         </div>
         <div>
           <h4>Contact</h4>
@@ -503,7 +499,7 @@ function Footer({ contact, event }) {
         </div>
       </div>
       <div className="container footer-bottom">
-        © {new Date().getFullYear()} {event.shortName} · IIT Kharagpur
+        © {new Date().getFullYear()} {event.shortName} · {event.edition}
       </div>
     </footer>
   );

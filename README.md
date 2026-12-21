@@ -1,6 +1,6 @@
-# ISMS 2027 · IIT Kharagpur — website
+# Soil Moisture School 2027 · IIT Kharagpur — website
 
-IEEE GRSS International Soil Moisture School, India edition, hosted by IIT Kharagpur.
+Soil Moisture School 2027, organised by the School of Water Resources, IIT Kharagpur.
 
 - **Frontend:** React 18 + Vite (`src/`)
 - **Backend:** Python serverless functions on Vercel (`api/`)
