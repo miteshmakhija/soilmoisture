@@ -217,6 +217,22 @@ p { margin: 0 0 1rem; }
   .footer-grid { grid-template-columns: 1fr; }
   .soil-art { height: 90px; }
 }
+/* Comfortable tap targets and narrow-phone fixes */
+@media (max-width: 640px) {
+  .footer a, .organizer .text-link, .note .text-link { display: inline-block; padding: 0.55rem 0; }
+  .footer p { margin: 0; }
+  .facts { gap: 0.6rem; flex-wrap: nowrap; }
+  .facts div { min-width: 0; padding-left: 0.6rem; }
+  .facts strong { font-size: 1.5rem; }
+  .facts span { font-size: 0.75rem; display: block; line-height: 1.3; }
+  .timeline li { flex-wrap: nowrap; gap: 0.6rem; }
+  .timeline li em { margin-left: auto; }
+  .header-inner { padding-top: env(safe-area-inset-top); }
+}
+@media (max-width: 360px) {
+  .hero h1 { font-size: 2rem; }
+  .timeline li em { display: none; }
+}
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .satellite { animation: none; }
