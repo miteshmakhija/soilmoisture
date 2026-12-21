@@ -116,13 +116,6 @@ p { margin: 0 0 1rem; }
 .topic h4 { margin-top: 0.3rem; color: var(--navy); }
 .topic p { color: var(--muted); font-size: 0.94rem; margin: 0; }
 
-/* At a glance */
-.glance dl { margin: 0; }
-.glance dl > div { padding: 0.75rem 0; border-bottom: 1px solid var(--line); }
-.glance dl > div:last-child { border-bottom: 0; }
-.glance dt { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--soil); }
-.glance dd { margin: 0.15rem 0 0; color: var(--ink); font-weight: 500; }
-
 /* IIT KGP */
 .facts { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1.5rem; }
 .facts div { flex: 1; min-width: 120px; border-left: 3px solid var(--accent); padding-left: 0.9rem; }

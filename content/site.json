@@ -1,20 +1,20 @@
 {
   "_README": "Edit this one file to update the website. Both the React frontend and the Python API (/api/content) read it. Fields marked TBA are placeholders.",
+
   "event": {
-    "shortName": "Soil Moisture School 2027",
-    "title": "Soil Moisture School",
-    "edition": "IIT Kharagpur",
+    "shortName": "ISMS 2027",
+    "title": "International Soil Moisture School",
+    "edition": "India Edition",
     "tagline": "From in-situ sensors to satellites: hands-on training in measuring and using soil moisture.",
-    "sponsorLine": "Organised by the School of Water Resources, IIT Kharagpur",
+    "sponsorLine": "Sponsored by the IEEE Geoscience and Remote Sensing Society (GRSS)",
     "host": "IIT Kharagpur, West Bengal, India",
     "datesText": "Dates to be announced",
     "startDate": "",
     "durationDays": "4",
     "seats": "TBA",
-    "applicationDeadlineText": "TBA",
-    "year": "2027",
-    "kicker": "Organised by the School of Water Resources, IIT Kharagpur"
+    "applicationDeadlineText": "TBA"
   },
+
   "application": {
     "isOpen": false,
     "googleFormUrl": "",
@@ -22,95 +22,50 @@
     "closedMessage": "Applications will open soon. The application form link will appear here.",
     "note": "Applications are collected through a Google Form. Shortlisted applicants will be informed by email."
   },
+
   "importantDates": [
-    {
-      "label": "Applications open",
-      "date": "TBA"
-    },
-    {
-      "label": "Last date to apply",
-      "date": "TBA"
-    },
-    {
-      "label": "Selection & travel-support results",
-      "date": "TBA"
-    },
-    {
-      "label": "School begins at IIT Kharagpur",
-      "date": "TBA"
-    }
+    { "label": "Applications open", "date": "TBA" },
+    { "label": "Last date to apply", "date": "TBA" },
+    { "label": "Selection & travel-support results", "date": "TBA" },
+    { "label": "School begins at IIT Kharagpur", "date": "TBA" }
   ],
+
   "aboutSchool": {
     "paragraphs": [
       "Soil moisture is an Essential Climate Variable. It controls how energy and water move between the land and the atmosphere, and it underpins weather and flood forecasting, drought monitoring and crop-yield prediction.",
       "Soil moisture is usually measured by local in-situ sensors, while satellite missions such as SMAP and SMOS, ESA's Sentinel-1 and the NASA-ISRO NISAR mission estimate it over large areas. Linking the two is one of the field's central challenges.",
-      "The Soil Moisture School 2027 at IIT Kharagpur brings students, young professionals and practitioners together with leading scientists from India and abroad for lectures and hands-on sessions on measuring, retrieving and using soil moisture data."
+      "The IEEE GRSS International Soil Moisture School (ISMS) brings students, young professionals and practitioners together with leading scientists for lectures and hands-on sessions on measuring, retrieving and using soil moisture data. The 2027 school will be hosted by IIT Kharagpur."
     ],
-    "atAGlance": [
-      {
-        "label": "Format",
-        "value": "Lectures, hands-on labs and field sessions"
-      },
-      {
-        "label": "Duration",
-        "value": "4 days (tentative)"
-      },
-      {
-        "label": "Participants",
-        "value": "Students, researchers and early-career professionals"
-      },
-      {
-        "label": "Venue",
-        "value": "IIT Kharagpur campus"
-      }
-    ]
+    "pastEditions": [
+      { "year": "2022", "place": "Amherst, USA" },
+      { "year": "2023", "place": "Mumbai, India" },
+      { "year": "2024", "place": "Budapest, Hungary" },
+      { "year": "2027", "place": "Kharagpur, India", "current": true }
+    ],
+    "parentSiteUrl": "https://sites.google.com/umass.edu/ieee-grss-isms/home-page"
   },
+
   "topics": [
-    {
-      "title": "Hydrology & land surface",
-      "text": "Why soil moisture matters for the water, energy and carbon cycles."
-    },
-    {
-      "title": "In-situ measurement",
-      "text": "Sensors, networks and field sampling, with hands-on practice."
-    },
-    {
-      "title": "Microwave radiometry",
-      "text": "Passive retrievals from SMAP and SMOS."
-    },
-    {
-      "title": "Radar & SAR",
-      "text": "Active sensing with Sentinel-1 and the NASA-ISRO NISAR mission."
-    },
-    {
-      "title": "GNSS reflectometry",
-      "text": "Using reflected navigation signals to sense the land surface."
-    },
-    {
-      "title": "Applications",
-      "text": "Drought, floods, agriculture and climate: turning data into decisions."
-    }
+    { "title": "Hydrology & land surface", "text": "Why soil moisture matters for the water, energy and carbon cycles." },
+    { "title": "In-situ measurement", "text": "Sensors, networks and field sampling, with hands-on practice." },
+    { "title": "Microwave radiometry", "text": "Passive retrievals from SMAP and SMOS." },
+    { "title": "Radar & SAR", "text": "Active sensing with Sentinel-1 and the NASA-ISRO NISAR mission." },
+    { "title": "GNSS reflectometry", "text": "Using reflected navigation signals to sense the land surface." },
+    { "title": "Applications", "text": "Drought, floods, agriculture and climate: turning data into decisions." }
   ],
+
   "aboutIITKGP": {
     "paragraphs": [
       "The Indian Institute of Technology Kharagpur, founded in 1951, is the first of the IITs and one of India's leading institutions for engineering, science and technology. Its 2,100-acre campus is in West Bengal, about 120 km west of Kolkata.",
       "The school will be organised from the School of Water Resources, an interdisciplinary centre for teaching and research in water engineering and management, hydrology and remote sensing of water resources."
     ],
     "facts": [
-      {
-        "value": "1951",
-        "label": "First IIT, founded"
-      },
-      {
-        "value": "75",
-        "label": "Years: Platinum Jubilee"
-      },
-      {
-        "value": "2,100",
-        "label": "Acre campus"
-      }
+      { "value": "1951", "label": "First IIT, founded" },
+      { "value": "75", "label": "Years: Platinum Jubilee" },
+      { "value": "2,100", "label": "Acre campus" }
     ]
   },
+
   "organizers": [
     {
       "name": "Prof. Gurjeet Singh",
@@ -121,71 +76,22 @@
       "email": "gurjeet@swr.iitkgp.ac.in"
     }
   ],
+
   "speakers": [
-    {
-      "name": "To be announced",
-      "title": "",
-      "affiliation": "Massachusetts Institute of Technology (MIT), USA",
-      "photo": "",
-      "bio": ""
-    },
-    {
-      "name": "To be announced",
-      "title": "",
-      "affiliation": "NASA Jet Propulsion Laboratory (JPL), USA",
-      "photo": "",
-      "bio": ""
-    },
-    {
-      "name": "To be announced",
-      "title": "",
-      "affiliation": "International faculty",
-      "photo": "",
-      "bio": ""
-    },
-    {
-      "name": "To be announced",
-      "title": "",
-      "affiliation": "IIT Kharagpur",
-      "photo": "",
-      "bio": ""
-    }
+    { "name": "To be announced", "title": "", "affiliation": "Massachusetts Institute of Technology (MIT), USA", "photo": "", "bio": "" },
+    { "name": "To be announced", "title": "", "affiliation": "NASA Jet Propulsion Laboratory (JPL), USA", "photo": "", "bio": "" },
+    { "name": "To be announced", "title": "", "affiliation": "International faculty", "photo": "", "bio": "" },
+    { "name": "To be announced", "title": "", "affiliation": "IIT Kharagpur", "photo": "", "bio": "" }
   ],
+
   "programme": [
-    {
-      "day": "Day 1",
-      "title": "Arrival, registration & opening",
-      "items": [
-        "Welcome and introductions",
-        "Keynote lecture"
-      ]
-    },
-    {
-      "day": "Day 2",
-      "title": "Foundations",
-      "items": [
-        "Hydrology and the role of soil moisture",
-        "Microwave radiometry (SMAP / SMOS)"
-      ]
-    },
-    {
-      "day": "Day 3",
-      "title": "Measurements & radar",
-      "items": [
-        "In-situ sensors: hands-on session",
-        "SAR basics, Sentinel-1 and NISAR"
-      ]
-    },
-    {
-      "day": "Day 4",
-      "title": "Emerging methods & applications",
-      "items": [
-        "GNSS reflectometry",
-        "Applications and closing session"
-      ]
-    }
+    { "day": "Day 1", "title": "Arrival, registration & opening", "items": ["Welcome and introductions", "Keynote lecture"] },
+    { "day": "Day 2", "title": "Foundations", "items": ["Hydrology and the role of soil moisture", "Microwave radiometry (SMAP / SMOS)"] },
+    { "day": "Day 3", "title": "Measurements & radar", "items": ["In-situ sensors: hands-on session", "SAR basics, Sentinel-1 and NISAR"] },
+    { "day": "Day 4", "title": "Emerging methods & applications", "items": ["GNSS reflectometry", "Applications and closing session"] }
   ],
   "programmeNote": "Tentative outline. The detailed agenda will be published closer to the school.",
+
   "eligibility": {
     "who": [
       "Master's and PhD students in remote sensing, hydrology, agriculture, civil, environmental or electrical engineering, and related fields",
@@ -195,52 +101,35 @@
     "fee": "TBA",
     "selection": "Participants are selected based on their application, academic background and statement of motivation."
   },
+
   "travelSupport": {
-    "summary": "Limited travel support may be available for selected participants. Details will be announced.",
+    "summary": "Limited travel support is expected to be available for selected participants, with sponsorship from IEEE GRSS.",
     "points": [
       "Details of eligibility and amounts: TBA",
       "Apply for travel support in the same Google Form",
       "Campus accommodation details: TBA"
     ]
   },
+
   "sponsors": [
-    {
-      "name": "IEEE Geoscience and Remote Sensing Society (GRSS)",
-      "logo": "",
-      "url": "https://www.grss-ieee.org/",
-      "tier": "Proposed sponsor (TBA)"
-    },
-    {
-      "name": "IIT Kharagpur",
-      "logo": "",
-      "url": "https://www.iitkgp.ac.in/",
-      "tier": "Host institute"
-    }
+    { "name": "IEEE Geoscience and Remote Sensing Society (GRSS)", "logo": "", "url": "https://www.grss-ieee.org/", "tier": "Principal sponsor" },
+    { "name": "IIT Kharagpur", "logo": "", "url": "https://www.iitkgp.ac.in/", "tier": "Host institute" }
   ],
-  "sponsorCallout": "Sponsorship is being finalised. Interested in supporting the school? Write to the organisers.",
+  "sponsorCallout": "Interested in supporting the school? Write to the organisers.",
+
   "venue": {
     "name": "IIT Kharagpur campus",
     "address": "Indian Institute of Technology Kharagpur, Kharagpur, West Bengal 721302, India",
     "mapEmbedUrl": "https://maps.google.com/maps?q=IIT%20Kharagpur&z=14&output=embed",
     "howToReach": [
-      {
-        "mode": "By air",
-        "text": "The nearest international airport is Netaji Subhas Chandra Bose International Airport, Kolkata (CCU), about 3 hours by road."
-      },
-      {
-        "mode": "By train",
-        "text": "Kharagpur Junction (KGP) is well connected to Howrah (Kolkata) and the rest of India. The campus is about 15 minutes from the station."
-      },
-      {
-        "mode": "By road",
-        "text": "Kharagpur is on the Mumbai–Kolkata highway, about 120 km west of Kolkata."
-      }
+      { "mode": "By air", "text": "The nearest international airport is Netaji Subhas Chandra Bose International Airport, Kolkata (CCU), about 3 hours by road." },
+      { "mode": "By train", "text": "Kharagpur Junction (KGP) is well connected to Howrah (Kolkata) and the rest of India. The campus is about 15 minutes from the station." },
+      { "mode": "By road", "text": "Kharagpur is on the Mumbai–Kolkata highway, about 120 km west of Kolkata." }
     ]
   },
+
   "contact": {
-    "emails": [
-      "gurjeet@swr.iitkgp.ac.in"
-    ],
+    "emails": ["gurjeet@swr.iitkgp.ac.in"],
     "phone": "",
     "address": "School of Water Resources, IIT Kharagpur, West Bengal 721302, India"
   }
