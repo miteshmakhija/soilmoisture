@@ -138,9 +138,10 @@ function SoilArt() {
   );
 }
 
-function Hero({ event, application }) {
+function Hero({ event, application, image }) {
   return (
-    <section id="top" className="hero">
+    <section id="top" className={`hero ${image ? "hero-photo" : ""}`}>
+      {image && <img className="hero-bg" src={image.src} alt="" fetchpriority="high" />}
       <div className="hero-glow" />
       <svg className="satellite" viewBox="0 0 120 60" aria-hidden="true">
         <rect x="45" y="20" width="30" height="20" rx="3" fill="#e8eef7" />
@@ -184,7 +185,46 @@ function Hero({ event, application }) {
   );
 }
 
-function About({ aboutSchool, topics }) {
+function Credit({ img }) {
+  if (!img) return null;
+  return (
+    <a className="credit" href={img.page} target="_blank" rel="noreferrer">
+      {img.author} · {img.license}
+    </a>
+  );
+}
+
+function Measurement({ measurement, images }) {
+  if (!measurement) return null;
+  return (
+    <div className="measure">
+      <h3 className="sub-title">{measurement.title}</h3>
+      <p className="lead">{measurement.intro}</p>
+      <div className="grid grid-4">
+        {measurement.items.map((m) => {
+          const img = images?.[m.image];
+          return (
+            <article className="card measure-card" key={m.title}>
+              {img && (
+                <figure>
+                  <img src={img.src} alt={img.alt} loading="lazy" />
+                  <Credit img={img} />
+                </figure>
+              )}
+              <div className="measure-body">
+                <span className="tag">{m.tag}</span>
+                <h4>{m.title}</h4>
+                <p>{m.text}</p>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+function About({ aboutSchool, topics, measurement, images }) {
   return (
     <Section id="about" eyebrow="About the school" title="Why a school on soil moisture?">
       <div className="two-col">
@@ -209,6 +249,7 @@ function About({ aboutSchool, topics }) {
           </ol>
         </div>
       </div>
+      <Measurement measurement={measurement} images={images} />
       <h3 className="sub-title">What you will learn</h3>
       <div className="grid grid-3">
         {topics.map((t, i) => (
@@ -223,14 +264,18 @@ function About({ aboutSchool, topics }) {
   );
 }
 
-function IITKGP({ aboutIITKGP, organizers }) {
+function IITKGP({ aboutIITKGP, organizers, images }) {
+  const img = images?.[aboutIITKGP.image];
   return (
     <Section id="iitkgp" eyebrow="The host" title="IIT Kharagpur" tone="tint">
       <div className="host-grid">
-        {aboutIITKGP.photo && (
+        {img && (
           <figure className="host-photo">
-            <img src={aboutIITKGP.photo} alt={aboutIITKGP.photoCaption || "IIT Kharagpur"} loading="lazy" />
-            {aboutIITKGP.photoCaption && <figcaption>{aboutIITKGP.photoCaption}</figcaption>}
+            <img src={img.src} alt={img.alt} loading="lazy" />
+            <figcaption>
+              {img.subject}
+              <Credit img={img} />
+            </figcaption>
           </figure>
         )}
         <div className="prose">
@@ -471,7 +516,7 @@ function Venue({ venue }) {
   );
 }
 
-function Footer({ contact, event }) {
+function Footer({ contact, event, images }) {
   return (
     <footer id="contact" className="footer">
       <div className="container footer-grid">
@@ -504,6 +549,25 @@ function Footer({ contact, event }) {
           ))}
         </div>
       </div>
+      {images && (
+        <details className="container credits">
+          <summary>Image credits</summary>
+          <ul>
+            {Object.values(images).map((img) => (
+              <li key={img.src}>
+                {img.subject}: {img.author},{" "}
+                {img.licenseUrl ? (
+                  <a href={img.licenseUrl} target="_blank" rel="noreferrer">{img.license}</a>
+                ) : (
+                  img.license
+                )}
+                , via{" "}
+                <a href={img.page} target="_blank" rel="noreferrer">Wikimedia Commons</a>
+              </li>
+            ))}
+          </ul>
+        </details>
+      )}
       <div className="container footer-bottom">
         © {new Date().getFullYear()} {event.shortName} · IIT Kharagpur
       </div>
@@ -517,9 +581,9 @@ export default function App() {
     <>
       <Header event={c.event} application={c.application} />
       <main>
-        <Hero event={c.event} application={c.application} />
-        <About aboutSchool={c.aboutSchool} topics={c.topics} />
-        <IITKGP aboutIITKGP={c.aboutIITKGP} organizers={c.organizers} />
+        <Hero event={c.event} application={c.application} image={c.images?.hero} />
+        <About aboutSchool={c.aboutSchool} topics={c.topics} measurement={c.measurement} images={c.images} />
+        <IITKGP aboutIITKGP={c.aboutIITKGP} organizers={c.organizers} images={c.images} />
         <Speakers speakers={c.speakers} />
         <Programme programme={c.programme} programmeNote={c.programmeNote} importantDates={c.importantDates} />
         <Eligibility eligibility={c.eligibility} travelSupport={c.travelSupport} event={c.event} />
@@ -527,7 +591,7 @@ export default function App() {
         <Sponsors sponsors={c.sponsors} sponsorCallout={c.sponsorCallout} contact={c.contact} />
         <Venue venue={c.venue} />
       </main>
-      <Footer contact={c.contact} event={c.event} />
+      <Footer contact={c.contact} event={c.event} images={c.images} />
     </>
   );
 }
